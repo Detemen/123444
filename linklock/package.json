@@ -1,0 +1,14 @@
+{
+  "name": "linklock",
+  "version": "1.0.0",
+  "description": "Viral link shortener with interactive challenges",
+  "scripts": {
+    "install-all": "cd backend && npm install",
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "setup": "npm run install-all && cp backend/.env.example backend/.env"
+  },
+  "keywords": ["viral", "link", "challenge", "interactive", "gamification"],
+  "author": "LinkLock Team",
+  "license": "MIT"
+}

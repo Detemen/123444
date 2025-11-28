@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkLock 🔐 - Заблокуй своє посилання!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔐 LinkLock</h1>
+            <p class="tagline">Зроби свої посилання інтерактивними!</p>
+        </header>
+
+        <main>
+            <section class="hero">
+                <h2>Створи посилання з загадкою</h2>
+                <p>Твої друзі мусять розгадати челендж щоб побачити контент</p>
+            </section>
+
+            <section class="create-form">
+                <div class="step">
+                    <span class="step-number">1</span>
+                    <label for="originalUrl">Оригінальне посилання</label>
+                    <input
+                        type="url"
+                        id="originalUrl"
+                        placeholder="https://youtube.com/watch?v=..."
+                        required
+                    >
+                </div>
+
+                <div class="step">
+                    <span class="step-number">2</span>
+                    <label>Тип челенджу</label>
+                    <div class="challenge-types">
+                        <button class="challenge-type active" data-type="question">
+                            ❓ Питання
+                        </button>
+                        <button class="challenge-type" data-type="math">
+                            🧮 Математика
+                        </button>
+                        <button class="challenge-type" data-type="choice">
+                            ✅ Вибір варіанту
+                        </button>
+                        <button class="challenge-type" data-type="riddle">
+                            🤔 Загадка
+                        </button>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <span class="step-number">3</span>
+                    <div id="challengeForm">
+                        <!-- Dynamic form based on challenge type -->
+                    </div>
+                </div>
+
+                <button id="createBtn" class="create-btn">
+                    🚀 Створити LinkLock
+                </button>
+            </section>
+
+            <section id="result" class="result" style="display: none;">
+                <h3>✅ Твоє посилання готове!</h3>
+                <div class="result-links">
+                    <div class="link-box">
+                        <label>Поділитись з друзями:</label>
+                        <div class="copy-group">
+                            <input type="text" id="shortUrl" readonly>
+                            <button class="copy-btn" data-target="shortUrl">📋 Копіювати</button>
+                        </div>
+                    </div>
+                    <div class="link-box">
+                        <label>Статистика:</label>
+                        <div class="copy-group">
+                            <input type="text" id="statsUrl" readonly>
+                            <button class="copy-btn" data-target="statsUrl">📋 Копіювати</button>
+                        </div>
+                    </div>
+                </div>
+                <button id="createAnother" class="secondary-btn">Створити ще одне</button>
+            </section>
+
+            <section class="features">
+                <h3>Чому LinkLock?</h3>
+                <div class="feature-grid">
+                    <div class="feature">
+                        <div class="feature-icon">🎮</div>
+                        <h4>Інтерактивно</h4>
+                        <p>Твої посилання стають грою</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">📊</div>
+                        <h4>Статистика</h4>
+                        <p>Дивись хто і як швидко розгадав</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🔥</div>
+                        <h4>Вірусно</h4>
+                        <p>Люди діляться далі!</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🆓</div>
+                        <h4>Безкоштовно</h4>
+                        <p>Використовуй без обмежень</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="examples">
+                <h3>Приклади використання</h3>
+                <div class="example-grid">
+                    <div class="example">
+                        <strong>🎂 День народження:</strong> "Розгадай коли я народився щоб отримати запрошення!"
+                    </div>
+                    <div class="example">
+                        <strong>🎁 Подарунки:</strong> "Відповідь на загадку = адреса де я сховав подарунок"
+                    </div>
+                    <div class="example">
+                        <strong>📚 Освіта:</strong> "Розв'яжи задачу щоб отримати доступ до матеріалів"
+                    </div>
+                    <div class="example">
+                        <strong>🎭 Розваги:</strong> "Тільки справжні фани серіалу зможуть розблокувати trailer!"
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Зроблено з ❤️ для вірусного поширення</p>
+            <p><a href="stats.html">📊 Таблиця лідерів</a></p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
